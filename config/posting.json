@@ -1,0 +1,26 @@
+{
+  "postsPerDay": 7,
+  "platforms": ["tiktok", "instagram", "facebook"],
+  "postingWindows": [
+    "07:00", "09:30", "11:00", "13:00", "16:00", "18:30", "20:00"
+  ],
+  "hashtagsBySkill": {
+    "baseball": ["#baseball", "#baseballlife", "#batting", "#learnbaseball"],
+    "basketball": ["#basketball", "#hoops", "#learnbasketball", "#basketballtraining"],
+    "boxing": ["#boxing", "#boxingtraining", "#learnboxing", "#boxinglife"],
+    "dance": ["#dance", "#dancelessons", "#learndance", "#dancing"],
+    "football": ["#football", "#footballtraining", "#learnfootball", "#gridiron"],
+    "golf": ["#golf", "#golflife", "#learngolf", "#golfswing"],
+    "guitar": ["#guitar", "#learnguitar", "#guitarlessons", "#acoustic"],
+    "piano": ["#piano", "#learnpiano", "#pianolessons", "#keys"],
+    "pickleball": ["#pickleball", "#pickleballlife", "#learnpickleball", "#dink"],
+    "singing": ["#singing", "#vocals", "#learnsinging", "#singinglessons"],
+    "soccer": ["#soccer", "#football", "#learnsoccer", "#soccertraining"],
+    "surfing": ["#surfing", "#surf", "#learnsurfing", "#surflife"],
+    "tennis": ["#tennis", "#tennislife", "#learntennis", "#tennislessons"],
+    "violin": ["#violin", "#learnviolin", "#violinlessons", "#strings"],
+    "yoga": ["#yoga", "#yogalife", "#learnyoga", "#yogapractice"]
+  },
+  "globalHashtags": ["#teachmeto", "#lessons", "#beginner", "#learnwithme"],
+  "pexelsAttribution": "footage: Pexels"
+}

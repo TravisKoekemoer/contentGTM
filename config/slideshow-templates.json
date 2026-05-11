@@ -1,0 +1,84 @@
+{
+  "templates": [
+    {
+      "id": "tips",
+      "name": "Beginner tips",
+      "itemLabel": "tip",
+      "angle": "Actionable beginner tips a {skill} coach would give in a first lesson.",
+      "coverHint": "Provocative title framed as advice (e.g. 'Golf tips your coach won't tell you', '3 {skill} tips that actually help')",
+      "itemHint": "Each item is a specific, actionable tip. Main line is the action to take. Clarifier explains why it works."
+    },
+    {
+      "id": "mistakes",
+      "name": "Beginner mistakes",
+      "itemLabel": "mistake",
+      "angle": "Common mistakes that hold beginners back or make them quit {skill}.",
+      "coverHint": "Title that calls out mistakes (e.g. '3 mistakes killing beginner {skill} players', 'Why 90% of beginners quit {skill}')",
+      "itemHint": "Each item is a mistake. Main line names the mistake bluntly. Clarifier explains the cost of doing it or how to fix it."
+    },
+    {
+      "id": "signs",
+      "name": "Signs it's perfect for you",
+      "itemLabel": "sign",
+      "angle": "Personality or lifestyle signals that mean {skill} is a great match for the viewer.",
+      "coverHint": "Title that feels like a personality quiz (e.g. '3 signs {skill} is made for you', 'Is {skill} your sport? 3 signs say yes')",
+      "itemHint": "Each item is an identity statement the reader can self-identify with. Main line is the trait. Clarifier explains why {skill} fits that trait perfectly."
+    },
+    {
+      "id": "myths",
+      "name": "Myths debunked",
+      "itemLabel": "myth",
+      "angle": "Widely-believed myths about {skill} that stop beginners from starting.",
+      "coverHint": "Title that challenges assumptions (e.g. '3 {skill} myths holding you back', 'What they don't tell you about starting {skill}')",
+      "itemHint": "Each item debunks a myth. Main line states the myth bluntly. Clarifier explains the truth."
+    },
+    {
+      "id": "why_lessons",
+      "name": "Why you need a coach",
+      "itemLabel": "reason",
+      "angle": "Specific reasons why a coach accelerates progress in {skill} compared to self-teaching.",
+      "coverHint": "Title that sells lessons (e.g. 'Why every beginner {skill} player needs a coach', 'Self-taught {skill} vs. coached — the difference')",
+      "itemHint": "Each item is a reason lessons beat self-teaching. Main line states the benefit. Clarifier shows the tangible difference a coach makes."
+    },
+    {
+      "id": "quick_wins",
+      "name": "Quick wins for beginners",
+      "itemLabel": "win",
+      "angle": "Small adjustments that produce immediate, visible results for beginner {skill} players.",
+      "coverHint": "Title that promises instant results (e.g. '3 {skill} wins you'll feel on day 1', 'Quick {skill} fixes that actually work')",
+      "itemHint": "Each item is a tiny change with an immediate payoff. Main line names the change. Clarifier describes the felt result."
+    },
+    {
+      "id": "hidden_truths",
+      "name": "What no one tells you",
+      "itemLabel": "truth",
+      "angle": "Insider truths about {skill} that beginners never hear, but every coach knows.",
+      "coverHint": "Curiosity-gap title (e.g. 'What no one tells {skill} beginners', '3 {skill} truths coaches don't post about')",
+      "itemHint": "Each item is a surprising insider truth. Main line states the truth bluntly. Clarifier explains why it matters and what most beginners assume instead."
+    },
+    {
+      "id": "stages",
+      "name": "Stages of every beginner",
+      "itemLabel": "stage",
+      "angle": "Relatable, self-aware comedic progression every beginner {skill} player goes through.",
+      "coverHint": "Title that signals shared experience (e.g. 'The 5 stages of every {skill} beginner', '{skill} beginner stages, ranked')",
+      "itemHint": "Each item is a stage in the beginner journey. Main line names the stage with personality. Clarifier captures the feeling or mistake of that stage. The final stage is always 'finally booked a coach.'"
+    },
+    {
+      "id": "dont_waste_money",
+      "name": "Don't waste money on",
+      "itemLabel": "trap",
+      "angle": "Common purchases or shortcuts {skill} beginners waste money on instead of investing in actual coaching.",
+      "coverHint": "Title that calls out wasted spend (e.g. 'Stop wasting money on {skill} gear', '3 {skill} purchases that won't make you better')",
+      "itemHint": "Each item is a money trap beginners fall into. Main line names the trap. Clarifier explains why it doesn't fix the real problem and that a coach would."
+    },
+    {
+      "id": "insider_things",
+      "name": "Things only players understand",
+      "itemLabel": "thing",
+      "angle": "Insider experiences only people who actually play {skill} understand, designed to make viewers want to be in the club.",
+      "coverHint": "Community-coded title (e.g. 'Things only {skill} players understand', 'IYKYK: {skill} edition')",
+      "itemHint": "Each item is a niche, slightly humorous community moment. Main line describes the moment. Clarifier captures the emotional payoff or in-joke."
+    }
+  ]
+}

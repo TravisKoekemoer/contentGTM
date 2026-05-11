@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(cmd.exe /c \"where node && where npm\")",
+      "Bash(cmd.exe /c \"where python\")",
+      "WebFetch(domain:clawhub.ai)",
+      "WebFetch(domain:developers.buffer.com)"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "skills": [
+    "baseball", "basketball", "boxing", "dance", "football",
+    "golf", "guitar", "piano", "pickleball", "singing",
+    "soccer", "surfing", "tennis", "violin", "yoga"
+  ],
+  "pexelsQueries": {
+    "baseball": ["baseball batting", "baseball player swinging", "baseball pitcher"],
+    "basketball": ["basketball player dribbling", "basketball shooting hoop", "basketball training"],
+    "boxing": ["boxing training", "boxer punching bag", "boxing gloves workout"],
+    "dance": ["dance lesson", "dancer performing", "hip hop dance"],
+    "football": ["american football player", "football training drill", "quarterback throwing"],
+    "golf": ["golf swing", "golfer putting", "golf course lesson"],
+    "guitar": ["person playing guitar", "guitar lesson", "acoustic guitar close up"],
+    "piano": ["person playing piano", "piano lesson", "pianist hands keys"],
+    "pickleball": ["pickleball player", "pickleball court", "pickleball paddle"],
+    "singing": ["person singing microphone", "vocalist performing", "singing lesson studio"],
+    "soccer": ["soccer player dribbling", "soccer training", "football kick"],
+    "surfing": ["surfer riding wave", "surfing lesson", "surfboard ocean"],
+    "tennis": ["tennis player serving", "tennis lesson", "tennis court rally"],
+    "violin": ["person playing violin", "violinist performing", "violin lesson"],
+    "yoga": ["yoga pose", "yoga class", "yoga meditation stretching"]
+  },
+  "templates": [
+    {
+      "id": "signs_perfect",
+      "name": "3 signs {skill} is perfect for you",
+      "description": "Personality-based, shareable"
+    },
+    {
+      "id": "first_lesson",
+      "name": "What your first {skill} lesson actually looks like",
+      "description": "Demystifies booking"
+    },
+    {
+      "id": "best_for_trait",
+      "name": "The best sport for {trait}",
+      "description": "Trait-based recommendation"
+    },
+    {
+      "id": "stop_sleeping",
+      "name": "Stop sleeping on {skill}",
+      "description": "Hype/advocacy for less popular skills"
+    },
+    {
+      "id": "beginner_vs_6mo",
+      "name": "{skill} beginner vs 6 months",
+      "description": "Progression, aspirational"
+    },
+    {
+      "id": "quick_tips",
+      "name": "3 things every beginner {skill} player gets wrong",
+      "description": "Quick tips, educational"
+    },
+    {
+      "id": "pov_first_lesson",
+      "name": "POV: you finally booked your first {skill} lesson",
+      "description": "First-person POV narrative, viewer becomes the protagonist"
+    },
+    {
+      "id": "thirty_day_storytime",
+      "name": "I tried {skill} for 30 days. Here's what happened",
+      "description": "Compressed storytime with a transformation payoff"
+    },
+    {
+      "id": "nobody_tells_you",
+      "name": "Nobody tells {skill} beginners this",
+      "description": "Curiosity gap hook with insider reveal"
+    },
+    {
+      "id": "stages_of_beginner",
+      "name": "The 5 stages of every {skill} beginner",
+      "description": "Self-aware comedic progression, highly relatable"
+    }
+  ],
+  "traits": [
+    "introverts", "extroverts", "people who hate the gym",
+    "stressed-out professionals", "competitive people",
+    "creative types", "people who want to unplug",
+    "couples", "parents and kids", "solo adventurers"
+  ],
+  "linkFormat": "https://teachme.to/browse/{skill}/{state}/{city}?skill={skill}&utm_source=trav",
+  "cta": "Find your first lesson — link in bio"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "content-gtm",
+  "version": "1.0.0",
+  "description": "Automated short-form video pipeline for TeachMe.to",
+  "type": "module",
+  "scripts": {
+    "test": "node src/orchestrator.js test",
+    "generate": "node src/orchestrator.js generate",
+    "post": "node src/orchestrator.js post",
+    "pipeline": "node src/orchestrator.js all",
+    "preview": "node src/preview/server.js",
+    "slideshow": "node src/slideshow/orchestrator.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.0",
+    "fluent-ffmpeg": "^2.1.3",
+    "openai": "^6.34.0",
+    "opentype.js": "^1.3.4",
+    "sharp": "^0.34.5"
+  }
+}
